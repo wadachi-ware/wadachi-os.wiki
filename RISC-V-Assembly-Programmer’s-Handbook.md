@@ -3,7 +3,7 @@
 [ISA Specification](https://github.com/riscv/riscv-isa-manual/releases/download/Ratified-IMAFDQC/riscv-spec-20191213.pdf)
 Chap.25 の抜粋とメモ
 
-## 整数および浮動小数レジスタのアセンブラニーモニックと標準呼び出し規則での役割 
+## 整数および浮動小数レジスタのアセンブラニーモニックと標準呼出規則での役割 
 | Register | ABI Name | Description | Saver |
 |:---|:---|:---|:---|
 |x0|zero|Hard-wired zero|--|
