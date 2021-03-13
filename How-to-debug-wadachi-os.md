@@ -9,11 +9,19 @@ GDB サーバーを用いると、例えば QEMU でホストアーキテクチ�
 
 ## cargo で GDB サーバーを建てる方法
 
-cargo において GDB サーバーを建てる場合は次のようにすれば良い。
+cargo において GDB サーバーを建てる場合は次のようにすれば、tcpのポート1234でサーバーが建つ。
 
 ```
 cargo (run/test) -- -s -S
 ```
+
+もしくは、
+
+```
+cargo gdbserver
+```
+
+とすることでも GDB サーバーが立ち上がる（これは cargo のエイリアス機能で、.cargo/config に書いてあるだけ）。
 
 <details><summary>コマンドの詳細な説明</summary><div>
 
